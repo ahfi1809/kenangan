@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>💕 Our Sweet Memories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Floating hearts background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="header-title">💕 Our Sweet Memories 💕</div>
+    <p class="header-sub">Setiap momen bersamamu adalah keajaiban <span class="header-emoji">🌸</span></p>
+  </header>
+
+  <!-- Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker-inner">
+      💖 Aku sayang kamu &nbsp;•&nbsp; 🌸 Kamu yang terbaik &nbsp;•&nbsp; 🍓 Selalu bersamamu &nbsp;•&nbsp;
+      ✨ Kamu bikin hidupku berwarna &nbsp;•&nbsp; 🦋 Love you always &nbsp;•&nbsp;
+      💌 Tiap hari sama kamu itu menyenangkan &nbsp;•&nbsp; 🍰 Sweet like you &nbsp;•&nbsp;
+      💫 Forever &amp; always &nbsp;•&nbsp; 💖 Aku sayang kamu &nbsp;•&nbsp; 🌸 Kamu yang terbaik &nbsp;•&nbsp;
+    </div>
+  </div>
+
+  <main>
+
+    <!-- Love note -->
+    <div class="love-note fadeIn">
+      <p>
+        Halaman ini dibuat khusus untuk
+        <span class="editable" contenteditable="true" spellcheck="false">Vi</span>
+        &amp;
+        <span class="editable" contenteditable="true" spellcheck="false">Mia</span>
+        💝<br/>
+        Karena kenangan indah layak diabadikan dengan cara yang paling manis ✨
+      </p>
+    </div>
+
+    <!-- Photo Grid -->
+    <div class="section-title">📸 Foto Kenangan Kita</div>
+    <div class="photo-grid" id="photoGrid">
+
+      <div class="photo-card">
+        <div class="photo-sticker">💕</div>
+        <div class="photo-frame">
+          <img src="img1.jpg" alt="foto 1" onclick="openLightbox('img1.jpg')"/>
+        </div>
+        <div class="photo-caption"><input type="text" placeholder="💕"/></div>
+      </div>
+
+      <div class="photo-card">
+        <div class="photo-sticker">🌸</div>
+        <div class="photo-frame">
+          <img src="img2.jpg" alt="foto 2" onclick="openLightbox('img2.jpg')"/>
+        </div>
+        <div class="photo-caption"><input type="text" placeholder="🌸"/></div>
+      </div>
+
+      <div class="photo-card">
+        <div class="photo-sticker">✨</div>
+        <div class="photo-frame">
+          <img src="img3.jpg" alt="foto 3" onclick="openLightbox('img3.jpg')"/>
+        </div>
+        <div class="photo-caption"><input type="text" placeholder="✨"/></div>
+      </div>
+
+      <div class="photo-card">
+        <div class="photo-sticker">💖</div>
+        <div class="photo-frame">
+          <img src="img4.jpg" alt="foto 4" onclick="openLightbox('img4.jpg')"/>
+        </div>
+        <div class="photo-caption"><input type="text" placeholder="💖"/></div>
+      </div>
+
+      <!-- <div class="photo-card">
+        <div class="photo-sticker">🦋</div>
+        <div class="photo-frame">
+          <img src="img5.jpg" alt="foto 5" onclick="openLightbox('img5.jpg')"/>
+        </div>
+        <div class="photo-caption"><input type="text" placeholder="🦋"/></div>
+      </div> -->
+
+    </div>
+
+    <!-- Polaroid Strip -->
+    <div class="section-title" style="margin-top:2.5rem">🎞️ Strip Polaroid</div>
+    <div class="polaroid-strip">
+      <div class="polaroid" onclick="openLightbox('img1.jpg')">
+        <div class="polaroid-img"><img src="img1.jpg" alt=""/></div>
+        <div class="polaroid-label"><input type="text" value="Kita 💕" onclick="event.stopPropagation()"/></div>
+      </div>
+      <div class="polaroid" onclick="openLightbox('img2.jpg')">
+        <div class="polaroid-img"><img src="img2.jpg" alt=""/></div>
+        <div class="polaroid-label"><input type="text" value="Sayang 🌸" onclick="event.stopPropagation()"/></div>
+      </div>
+      <div class="polaroid" onclick="openLightbox('img3.jpg')">
+        <div class="polaroid-img"><img src="img3.jpg" alt=""/></div>
+        <div class="polaroid-label"><input type="text" value="Forever ✨" onclick="event.stopPropagation()"/></div>
+      </div>
+      <div class="polaroid" onclick="openLightbox('img4.jpg')">
+        <div class="polaroid-img"><img src="img4.jpg" alt=""/></div>
+        <div class="polaroid-label"><input type="text" value="My love 💌" onclick="event.stopPropagation()"/></div>
+      </div>
+      <div class="polaroid" onclick="openLightbox('img5.jpg')">
+        <div class="polaroid-img"><img src="img5.jpg" alt=""/></div>
+        <div class="polaroid-label"><input type="text" value="Together 🦋" onclick="event.stopPropagation()"/></div>
+      </div>
+      <div class="polaroid" onclick="openLightbox('img1.jpg')">
+        <div class="polaroid-img"><img src="img1.jpg" alt=""/></div>
+        <div class="polaroid-label"><input type="text" value="Memories 💖" onclick="event.stopPropagation()"/></div>
+      </div>
+      <div class="polaroid" onclick="openLightbox('img2.jpg')">
+        <div class="polaroid-img"><img src="img2.jpg" alt=""/></div>
+        <div class="polaroid-label"><input type="text" value="Us 🌷" onclick="event.stopPropagation()"/></div>
+      </div>
+    </div>
+
+
+  </main>
+
+  <footer>
+    Made with <span class="heartbeat">💖</span> khusus untuk kita berdua &nbsp;•&nbsp;
+    <span class="heartbeat">🌸</span> &nbsp; Forever Together &nbsp; <span class="heartbeat">🌸</span>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+    <img id="lightboxImg" src="" alt=""/>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
